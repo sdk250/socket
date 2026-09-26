@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v3
-    - name: make
+    - uses: actions/checkout@v4
+    - name: build
       run: make
+    - name: test
+      run: make test
